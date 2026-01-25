@@ -1,0 +1,17 @@
+All cart products cleared
+=== SCENARIO 1: Search and Add to Cart ===
+Product "iphone 13 pro" saved to cart_products.json
+✓ Scenario 1 Passed: iPhone 13 Pro successfully added to cart and verified
+=== Adding Second Product: ZARA COAT 3 ===
+Product "ZARA COAT 3" saved to cart_products.json
+✓ ZARA COAT 3 successfully added to cart and verified
+Total products count: 2 saved to cart_products.json
+✓ Total products in cart: 2
+=== Removing ZARA COAT 3 from Cart ===
+Found ZARA COAT 3: 1 occurrence(s)
+Attempting to click delete button...
+Error deleting ZARA COAT 3: locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('.cartSection:has-text(\'ZARA COAT 3\')').first().locator('button.btn.btn-danger').first()
+
+✓ Cart updated in JSON: Now contains 1 product(s)

@@ -1,10 +1,15 @@
 {
-  "name": "rahulshettyacademy",
+  "name": "webautomationapp",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test"
+    "test": "playwright test",
+    "test:allure": "playwright test",
+    "allure:generate": "node allure-report-generator.js",
+    "allure:open": "start allure-report/index.html",
+    "allure:clean": "node -e \"require('fs').rmSync('allure-results', { recursive: true, force: true }); require('fs').rmSync('allure-report', { recursive: true, force: true });\"",
+    "allure:report": "npm run test:allure && npm run allure:generate && npm run allure:open"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +17,7 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.57.0",
-    "@types/node": "^25.0.9"
+    "@types/node": "^25.0.9",
+    "allure-playwright": "^3.4.5"
   }
 }

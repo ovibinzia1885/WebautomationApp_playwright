@@ -1,0 +1,3 @@
+✓ Found 0 products in the range
+✓ Products: 
+✓ Screenshot saved to resources/search_results_range_200_300.png
