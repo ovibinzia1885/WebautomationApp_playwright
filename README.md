@@ -25,5 +25,7 @@ Install Allure CLI: npm install -g allure-commandline
 2. npm run allure: generate
 3. npm run allure: generate
 4. npm run allure: open
+## 📊 Allure Report Preview: 
+  ![image alt](https://github.com/ovibinzia1885/WebautomationApp_playwright/blob/main/allurereport.png?raw=true) 
 
 
